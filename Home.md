@@ -1,1 +1,1 @@
-Welcome to the types-js-boilerplate wiki!
+1. [Version 2 Migration](https://github.com/lipemat/types-js-boilerplate/wiki/Version-2-Migration)
