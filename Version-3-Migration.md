@@ -6,5 +6,5 @@ Version 3 introduces a new baseline of WP 6.6. Anything which was deprecated by 
 2. Convert all @deprecated items.
 3. Update this package to version 3.*.
 
-## Removed Items.
+## Removed Items:
 
