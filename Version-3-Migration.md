@@ -21,6 +21,24 @@ Version 3 introduces a new baseline of WP 6.6. Anything which was deprecated by 
 12. `select('core/editor').getBlockIndex`.
 13. `select('core/editor').getBlocks` use 'core/block-editor'.
 13. `select('core/editor').getSelectedBlockClientId` use 'core/block-editor'.
+1. `select('core/edit-post').isEditorPanelEnabled`  use 'core/editor'.
+2. `select('core/edit-post').isEditorPanelOpened`  use 'core/editor'.
+3. `select('core/edit-post').isEditorPanelRemoved`  use 'core/editor'.
+4. `select('core/edit-site').getCurrentTemplateNavigationPanelSubMenu`
+5. `select('core/edit-site').getHomeTemplateId`
+6. `select('core/edit-site').getPage`
+7. `select('core/edit-site').getNavigationPanelActiveMenu`
+8. `select('core/edit-site').isNavigationOpened`
+9. `dispatch( 'core/edit-post').removeEditorPanel` use 'core/editor'
+10. `dispatch( 'core/edit-post').toggleEditorPanelEnabled` use 'core/editor'
+11. `dispatch( 'core/edit-post').toggleEditorPanelOpened` use 'core/editor'
+12. `dispatch( 'core/editor').clearSelectedBlock`
+13. `dispatch( 'core/editor').selectBlock` use 'core/block-editor' 
+14. The entire '@wordpress/element' package.
+15. `_x`
+16. `_nx` 
+17. `BlockClientId` use `CreateBlock` 
+
 
 
 
